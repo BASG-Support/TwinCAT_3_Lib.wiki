@@ -32,8 +32,10 @@ Override : `LREAL`
 
 Axis_Error : `BOOL`
 * Get;
+
 Axis_Error_Id : `UDINT`
 * Get;
+
 Hardware_Error_Code : `UDINT`
 * Get;
 
