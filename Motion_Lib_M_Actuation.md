@@ -15,9 +15,9 @@ During implementation:
 
 ###More Info
 
-[Methods](Motion_Lib_M_Actuation_Methods)
+[Methods](Motion_Lib M_Actuation Methods)
 
-[Properties](Motion_Lib_M_Actuation_Properties)
+[Properties](Motion_Lib M_Actuation Properties)
 
 
 
