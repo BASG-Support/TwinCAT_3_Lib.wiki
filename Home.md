@@ -2,6 +2,8 @@
 ***
 ###Quick Datatype Guide (L: PLC; R: PC)
 
+`BOOL` = `bool`
+
 `LREAL` = `double`
 
 `REAL` = `float`
