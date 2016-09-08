@@ -1,0 +1,1 @@
+The ADS library wraps the standard function blocks into a client function block. Read/Write functions can be executed via the client's method calls.
