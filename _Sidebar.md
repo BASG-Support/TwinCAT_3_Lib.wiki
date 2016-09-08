@@ -5,7 +5,7 @@
 
 [Serial Comm Library](Serial_Lib)
 + [C_SERIALCOMM_PORT](Serial_Lib C_SerialComm_Port)
-+ [C_SERIALCOMM_PORT](Serial_Lib C_SerialComm_EL6)
-+ [C_SERIALCOMM_PORT](Serial_Lib C_SerialComm_PC)
+    + [C_SERIALCOMM_EL6](Serial_Lib C_SerialComm_EL6)
+    + [C_SERIALCOMM_PC](Serial_Lib C_SerialComm_PC)
 
 Binary Stream Library
