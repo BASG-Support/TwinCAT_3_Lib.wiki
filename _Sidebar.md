@@ -8,4 +8,6 @@
     + [C_SERIALCOMM_EL6](Serial_Lib C_SerialComm_EL6)
     + [C_SERIALCOMM_PC](Serial_Lib C_SerialComm_PC)
 
+[ADS Library](Ads_Lib)
+
 Binary Stream Library
