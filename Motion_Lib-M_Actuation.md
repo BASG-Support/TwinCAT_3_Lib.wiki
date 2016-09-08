@@ -3,7 +3,7 @@
 ##Module: Actuation
 
 ###Summary
-This function block (TwinCAT's equivalent of Class) wraps the MC2 function blocks into a convenient block with method and property calls.
+This is the core of the motion library. This function block wraps the MC2 function blocks into a convenient block with method and property calls.
 This object is a module which means it is required to be running in the program at all times. 
 
 Declaration:
