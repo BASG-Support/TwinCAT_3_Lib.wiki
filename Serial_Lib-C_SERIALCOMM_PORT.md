@@ -1,5 +1,7 @@
-#Class: C_SERIALCOMM_PORT
+##C_SERIALCOMM_PORT
 
-##Summary
+##Class: Serial Communication Port
 
-##More Info
+###Summary
+
+###More Info
