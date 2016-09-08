@@ -16,9 +16,7 @@ During implementation:
 
 ###More Info
 
-[Methods](Motion_Lib M_Actuation Methods)
-
-[Properties](Motion_Lib M_Actuation Properties)
+[Methods](Serial_lib C_SerialComm_PC Methods)
 
 
 
