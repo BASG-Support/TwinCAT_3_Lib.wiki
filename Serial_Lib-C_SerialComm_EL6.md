@@ -3,22 +3,27 @@
 ##Class: Serial Communication Port for EL6***
 
 ###Summary
-This function block (TwinCAT's equivalent of Class) wraps the MC2 function blocks into a convenient block with method and property calls.
-This object is a module which means it is required to be running in the program at all times. 
+C_SerialComm_EL6 is derived from C_SerialComm_Port.
+It contains the hardware mappings for EL6*** serial communication terminals, and overrides the base `Update_Buffer` method. 
 
 Declaration:
 
-`MachineAxis_01 : M_ACTUATION;`
+`cCommChannel : C_SerialComm_EL6;`
 
-During implementation:
+During implementation (Fast task):
 
-`MachineAxis_01();`    
+`cCommChannel.Update_Buffer();`
+
+During implementation (Normal task):
+
+`cCommChannel.Send(ADR(data_out), SIZEOF(data_out));`
+
+`cCommChannel.Receive(ADR(data_in));`    
 
 ###More Info
 
-[Methods](Motion_Lib M_Actuation Methods)
+[Methods](Motion_Lib C_SerialComm_EL6 Methods)
 
-[Properties](Motion_Lib M_Actuation Properties)
 
 
 
