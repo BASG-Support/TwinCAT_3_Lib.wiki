@@ -15,9 +15,9 @@ Usage:
 
 ###More Info
 
-[Methods](Serial_Lib C_SerialComm_Port Methods)
+[Methods](Serial_lib C_SerialComm_Port Methods)
 
-[Properties](Serial_Lib C_SerialComm_Port Properties)
+[Properties](Serial_lib C_SerialComm_Port Properties)
 
 
 
