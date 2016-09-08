@@ -9,5 +9,6 @@
     + [C_SERIALCOMM_PC](Serial_Lib C_SerialComm_PC)
 
 [ADS Library](Ads_Lib)
++ [C_ADSCLIENT](Ads_Lib C_AdsClient)
 
 Binary Stream Library
