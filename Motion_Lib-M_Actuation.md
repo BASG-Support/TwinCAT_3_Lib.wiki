@@ -14,6 +14,12 @@ During implementation:
 
 `MachineAxis_01();`    
 
+`IF MachineAxis_01.Move_To(position_00, velocity_00) < 0 THEN`
+
+`//PTP movement complete`
+
+`END_IF`
+
 ###More Info
 
 [Methods](Motion_Lib M_Actuation Methods)
