@@ -3,16 +3,21 @@
 ##Class: Serial Communication Port for PC
 
 ###Summary
-This function block (TwinCAT's equivalent of Class) wraps the MC2 function blocks into a convenient block with method and property calls.
-This object is a module which means it is required to be running in the program at all times. 
+The function block is derived from the C_SerialComm_Port function block, and contains the hardware mapping for PC serial communication ports.
 
 Declaration:
 
-`MachineAxis_01 : M_ACTUATION;`
+`cSerialChannel : C_SerialComm_PC;`
 
-During implementation:
+During implementation (Fast task):
 
-`MachineAxis_01();`    
+`cSerialChannel.Update_Buffer();` 
+
+During implementation (Normal task):
+
+`cSerialChannel.Receive(ADR(data_in));`
+
+`cSerialChannel.Send(ADR(data_out), SIZEOF(data_out));`   
 
 ###More Info
 
