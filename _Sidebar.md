@@ -11,4 +11,8 @@
 [ADS Library](Ads_Lib)
 + [C_ADSCLIENT](Ads_Lib C_AdsClient)
 
+Database Library
+
++ C_SQLITE
+
 Binary Stream Library
