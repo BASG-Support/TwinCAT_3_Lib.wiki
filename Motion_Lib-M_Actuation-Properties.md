@@ -97,7 +97,19 @@ Is_Moving : `BOOL`
 
 Mode : `E_ACUTATIONSTATE : UDINT`
 * Get;
-* Set;
+* Set{
+
+    `E_ACUTATIONSTATE.E_MANUAL_ACTUATION` to enable manual positioning methods (ie. Jogging).
+
+    `E_ACUTATIONSTATE.E_PTP_ACTUATION` to enable standard PTP methods.
+
+    `E_ACUTATIONSTATE.E_PTP_ACTUATION_EXECUTING` is used internally and have no effect here.
+
+    `E_ACUTATIONSTATE.E_SETPOINT_ACTUATION` to enable external set point methods.
+
+    `E_ACUTATIONSTATE.E_SETPOINT_ACTUATION_ACTIVATED` is used internally and have no effect here.
+
+    }
 
 Position : `LREAL`
 * Get;
